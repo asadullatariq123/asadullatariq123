@@ -16,6 +16,7 @@ A passionate Full-Stack Developer and AI Engineering student. I focus on buildin
 ### 🚀 Featured Projects & Focus Areas
 
 * **[Semantic Search & RAG Pipeline](https://github.com/asadullatariq123/NIAT-Masterclass---RAG-Challenge-Data-Page):** Developing an intelligent Retrieval-Augmented Generation pipeline using embeddings to handle contextual search queries over raw datasets.
+* **[AI Product Image Generator](https://github.com/asadullatariq123/AI-Product-Image-Generator-Stable-Diffusion):** Built an AI-driven image synthesis pipeline utilizing Stable Diffusion models and an interactive Gradio UI to generate studio-quality commercial product assets.
 * **Full-Stack Web Development:** Building dynamic, responsive applications utilizing React frontends and robust API architectures.
 
 * ---
